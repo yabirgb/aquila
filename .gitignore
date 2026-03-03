@@ -1,0 +1,40 @@
+# Rust
+/target/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.whl
+
+# Native extension artifacts
+*.so
+*.dylib
+*.dll
+
+# Tooling and local config
+.coverage
+.coverage.*
+htmlcov/
+.DS_Store
+.idea/
+.vscode/
